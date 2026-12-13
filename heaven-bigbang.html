@@ -1,0 +1,348 @@
+<title>ねこ勇者 天界・宇宙編</title>
+<meta name="claude:search" content="スマホ向け放置育成RPG「ねこ勇者」の追加コンテンツを紹介する1ページの特設サイト。星空のヒーローから、地獄の紅、天界の白金、宇宙の藍へと色が移り、新難易度ヘブンス・ビッグバンと決戦ボス、第二部・第三部の物語を紹介する。ゲームのアップデート告知ページ、ランディングページ。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="ねこ勇者 第二部 天界編・第三部 宇宙編。ヘブンスモード（敵の強くなる速さ10倍）とビッグバンモード（30倍）が登場。はんにゃねこ、ねこ神、はじまりのねこが待つ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800&family=Shippori+Mincho+B1:wght@600;800&display=swap">
+<style>
+/* レイアウト：地獄の底（紅）から天界（白金）をぬけて宇宙のはじまり（藍）へ。スクロールするほど「のぼっていく」1枚の縦長の絵 */
+:root {
+  --ink: #2A1E3A;          /* 夜空の藍。文字と枠 */
+  --cream: #FFF6E4;        /* 本編と同じクリーム */
+  --hell: #7A1426;         /* 地獄の紅 */
+  --ember: #FF6A4D;
+  --gold: #FFD76A;         /* 天界の金 */
+  --cloud: #FFFBF0;
+  --halo: #FFF1B8;
+  --cosmos: #10122E;       /* 宇宙の藍 */
+  --nebula: #7C6BFF;
+  --star: #E9E6FF;
+  --f-display: "Dela Gothic One", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --f-holy: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --f-body: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.86rem);
+  --step-0: clamp(0.95rem, 0.92rem + 0.15vw, 1.05rem);
+  --step-1: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem);
+  --step-2: clamp(1.6rem, 1.3rem + 1.4vw, 2.4rem);
+  --step-3: clamp(2.1rem, 1.4rem + 3.4vw, 4.4rem);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+body {
+  margin: 0;
+  background: var(--cosmos);
+  color: var(--star);
+  font-family: var(--f-body);
+  font-weight: 500;
+  font-size: var(--step-0);
+  line-height: 1.85;
+  overflow-x: hidden;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
+h1, h2, h3 { margin: 0; font-weight: 400; line-height: 1.25; text-wrap: balance; }
+p { margin: 0; }
+.wrap {
+  width: 100%; max-width: 1080px; margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.nw { white-space: nowrap; display: inline-block; }
+.eyebrow { font-family: var(--f-display); font-size: var(--step--1); letter-spacing: 0.14em; }
+
+/* ---------- ヒーロー：宇宙 ---------- */
+.hero { position: relative; overflow: hidden; padding-block: clamp(28px, 6vw, 64px) clamp(36px, 7vw, 80px);
+  background: radial-gradient(120% 80% at 70% 30%, #2B2470 0%, var(--cosmos) 60%); }
+#stars { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(16px, 4vw, 48px); align-items: center; }
+.hero-copy { display: grid; gap: 18px; justify-items: start; min-width: 0; }
+.back { font-size: var(--step--1); text-decoration: none; opacity: 0.8; border-bottom: 1px solid rgba(233,230,255,0.4); }
+.back:hover { opacity: 1; }
+.part-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.part-tags span { font-family: var(--f-display); font-size: var(--step--1); letter-spacing: 0.08em; border: 2px solid currentColor; border-radius: 999px; padding: 0.05em 0.9em 0.15em; }
+.part-tags .p2 { color: var(--gold); }
+.part-tags .p3 { color: #B7AEFF; }
+.hero h1 { font-family: var(--f-holy); font-weight: 800; font-size: var(--step-3); line-height: 1.15; letter-spacing: 0.02em; }
+.hero h1 em { font-style: normal; display: block; background: linear-gradient(90deg, var(--ember), var(--gold) 45%, #C8BDFF 80%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lead { font-size: var(--step-1); font-weight: 800; max-width: 26em; color: #DAD6FF; }
+.hero-art { position: relative; aspect-ratio: 1; max-width: 460px; width: 100%; justify-self: center; }
+.hero-art img { position: absolute; -webkit-mask-image: radial-gradient(circle, #000 58%, transparent 71%); mask-image: radial-gradient(circle, #000 58%, transparent 71%); }
+.hero-art .origin { width: 62%; left: 19%; top: 6%; animation: float 5s ease-in-out infinite; }
+.hero-art .kami { width: 40%; right: -2%; bottom: 4%; animation: float 4s ease-in-out infinite reverse; }
+.hero-art .hannya { width: 38%; left: -2%; bottom: 2%; animation: float 4.6s ease-in-out infinite; }
+.hero-art::before { content: ""; position: absolute; inset: 8%; border-radius: 50%; background: radial-gradient(circle, rgba(255,241,184,0.35), rgba(124,107,255,0.12) 55%, transparent 70%); }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.store-badge { display: inline-block; line-height: 0; border-radius: 12px; padding: 4px; background: #000; transition: transform 0.12s ease; }
+.store-badge:hover { transform: translateY(-2px); }
+.store-badge img { height: 56px; width: auto; max-width: none; }
+.cta-note { font-size: var(--step--1); line-height: 1.6; opacity: 0.85; }
+
+/* ---------- 倍率のはしご ---------- */
+.ladder-band { background: var(--cosmos); padding-block: clamp(48px, 8vw, 88px); border-top: 1px solid rgba(233,230,255,0.12); }
+.ladder-head { display: grid; gap: 10px; max-width: 40em; margin-bottom: 28px; }
+.ladder-head h2 { font-family: var(--f-display); font-size: var(--step-2); }
+.ladder { display: grid; gap: 10px; }
+.rung { display: grid; grid-template-columns: 9.5em minmax(0, 1fr) 4.2em; gap: 14px; align-items: center; }
+.rung b { font-family: var(--f-display); font-weight: 400; font-size: var(--step-0); white-space: nowrap; }
+.rung .bar { height: 22px; border-radius: 999px; background: rgba(233,230,255,0.08); overflow: hidden; }
+.rung .bar i { display: block; height: 100%; border-radius: 999px; width: var(--w); background: var(--c); }
+.rung .x { font-family: var(--f-display); text-align: right; font-variant-numeric: tabular-nums; }
+.rung.new b, .rung.new .x { color: var(--c); }
+.rung .tag { font-family: var(--f-body); font-weight: 800; font-size: 0.7rem; background: var(--c); color: var(--ink); border-radius: 999px; padding: 0 0.6em; margin-left: 6px; vertical-align: 2px; }
+.ladder-note { margin-top: 16px; font-size: var(--step--1); color: #B9B4E8; max-width: 46em; }
+
+/* ---------- 章（地獄 → 天界 → 宇宙） ---------- */
+.realm { position: relative; padding-block: clamp(56px, 9vw, 110px); overflow: hidden; }
+.realm-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; }
+.realm-grid.flip .scene { order: -1; }
+.realm-text { display: grid; gap: 16px; justify-items: start; min-width: 0; }
+.realm h2 { font-family: var(--f-holy); font-weight: 800; font-size: var(--step-2); }
+.realm .mode-chip { font-family: var(--f-display); font-size: var(--step--1); border-radius: 999px; padding: 0.1em 0.9em 0.2em; color: var(--ink); }
+.scene { border-radius: 22px; overflow: hidden; border: 3px solid currentColor; box-shadow: 0 24px 60px rgba(0,0,0,0.35); }
+.scene img { width: 100%; height: auto; }
+.quote { font-family: var(--f-holy); font-weight: 600; font-size: var(--step-1); line-height: 1.7; border-left: 4px solid currentColor; padding-left: 14px; }
+.quote small { display: block; font-family: var(--f-body); font-size: var(--step--1); font-weight: 800; opacity: 0.8; margin-top: 4px; }
+.bosses { display: flex; flex-wrap: wrap; gap: 12px 22px; }
+.boss { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 10px; align-items: center; }
+.boss img { width: 64px; height: 64px; object-fit: contain; -webkit-mask-image: radial-gradient(circle, #000 58%, transparent 71%); mask-image: radial-gradient(circle, #000 58%, transparent 71%); }
+.boss b { font-family: var(--f-display); font-weight: 400; display: block; line-height: 1.3; }
+.boss span { font-size: var(--step--1); opacity: 0.85; }
+
+.r-hell { background: linear-gradient(180deg, var(--cosmos) 0%, #3A0E1E 18%, var(--hell) 70%, #A8302B 100%); color: #FFE3DA; }
+.r-hell .mode-chip { background: #B9A2FF; }
+.r-hell .scene { color: var(--ember); }
+.r-heaven { background: linear-gradient(180deg, #A8302B 0%, #F2B36B 14%, var(--halo) 34%, var(--cloud) 100%); color: var(--ink); }
+.r-heaven .mode-chip { background: var(--gold); }
+.r-heaven .scene { color: #E7B640; }
+.r-heaven .realm-text p, .r-heaven .boss span { color: #4A3A55; }
+.r-cosmos { background: linear-gradient(180deg, var(--cloud) 0, #8F86E6 40px, #3B3394 120px, var(--cosmos) 60%); color: var(--star); }
+.r-cosmos .mode-chip { background: #9DB4FF; }
+.r-cosmos .scene { color: var(--nebula); }
+
+/* ---------- 新しいなかま・あらすじ ---------- */
+.saga { padding-block: clamp(56px, 9vw, 100px); background: var(--cosmos); }
+.saga-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(24px, 5vw, 56px); align-items: center; }
+.saga h2 { font-family: var(--f-display); font-size: var(--step-2); margin-bottom: 18px; }
+.chapters { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border-left: 2px solid rgba(233,230,255,0.25); }
+.chapters li { position: relative; padding: 6px 0 14px 22px; }
+.chapters li::before { content: ""; position: absolute; left: -7px; top: 14px; width: 12px; height: 12px; border-radius: 50%; background: var(--c, var(--gold)); box-shadow: 0 0 10px var(--c, var(--gold)); }
+.chapters b { font-family: var(--f-holy); font-weight: 800; font-size: var(--step-1); display: block; }
+.chapters span { font-size: var(--step--1); color: #B9B4E8; }
+.chibi { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 12px; align-items: center; margin-top: 18px; background: rgba(233,230,255,0.06); border-radius: 18px; padding: 12px 16px; }
+.chibi img { width: 72px; height: 72px; object-fit: contain; }
+.phones { display: flex; gap: 16px; }
+.phone { width: min(260px, 40vw); border: 5px solid #3B3394; border-radius: 30px; overflow: hidden; background: #000; box-shadow: 0 18px 40px rgba(0,0,0,0.45); }
+.phone img { width: 100%; }
+.phone:nth-child(2) { margin-top: 40px; }
+.phones { align-items: flex-start; }
+
+/* ---------- 締め ---------- */
+.goal { padding-block: clamp(56px, 9vw, 100px); text-align: center; background: radial-gradient(90% 70% at 50% 100%, #3B3394 0%, var(--cosmos) 70%); }
+.goal .inner { display: grid; justify-items: center; gap: 18px; }
+.goal h2 { font-family: var(--f-holy); font-weight: 800; font-size: var(--step-2); }
+.goal img.cat { width: 150px; }
+footer { background: #07081A; color: #B9B4E8; padding-block: 30px; font-size: var(--step--1); }
+.foot { display: flex; flex-wrap: wrap; gap: 12px 26px; justify-content: space-between; align-items: center; }
+.foot nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.foot a { text-decoration: none; border-bottom: 1px solid rgba(185,180,232,0.4); }
+.contact { user-select: all; }
+
+@media (max-width: 820px) {
+  .hero-grid, .realm-grid, .saga-grid { grid-template-columns: minmax(0, 1fr); }
+  .realm-grid.flip .scene { order: 0; }
+  .hero-art { max-width: 340px; }
+  .phones { justify-content: center; }
+}
+@media (max-width: 440px) {
+  .rung { grid-template-columns: 5.6em minmax(0, 1fr) 3em; gap: 8px; }
+  .rung b { font-size: 0.85rem; }
+  .rung .tag { display: none; }
+  .phone { width: 44vw; border-width: 4px; border-radius: 22px; }
+}
+</style>
+
+<!-- ヒーロー：宇宙のはじまり -->
+<header class="hero">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <a class="back" href="index.html">← ねこ勇者 公式サイト</a>
+      <div class="part-tags"><span class="p2">第二部 天界編</span><span class="p3">第三部 宇宙編</span></div>
+      <h1><span class="nw">地獄の底から、</span><em><span class="nw">宇宙の</span><span class="nw">はじまりへ。</span></em></h1>
+      <p class="lead">ヘル30000Fの先に、新しい難易度「ヘブンス」と「ビッグバン」。物語は天界をこえ、宇宙が生まれた瞬間までさかのぼる。</p>
+      <div class="cta-row">
+        <!-- ★公開後に App Store のURLへ（下の APP_STORE_URL） -->
+        <a class="store-badge" href="#play" data-appstore>
+          <img src="img/appstore-badge-preorder-jp.svg" alt="App Storeで予約注文" width="161" height="60">
+        </a>
+        <p class="cta-note">アップデートで登場<br>基本プレイ無料・iPhone／iPad</p>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <img class="origin" src="img/ex/boss_origin.webp" alt="" width="250" height="250">
+      <img class="hannya" src="img/ex/boss_hannya.webp" alt="" width="230" height="230">
+      <img class="kami" src="img/ex/boss_kami.webp" alt="" width="250" height="250">
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 敵の強くなる速さ -->
+  <section class="ladder-band" aria-labelledby="ladder-h">
+    <div class="wrap">
+      <div class="ladder-head">
+        <p class="eyebrow" style="color:var(--gold)">転生モード</p>
+        <h2 id="ladder-h"><span class="nw">敵の強くなる速さ、</span><span class="nw">最大30倍。</span></h2>
+        <p>転生するときに選ぶ難易度に、ヘブンスとビッグバンが加わりました。むずかしいほど、転生でもらえるオーブはけたちがいに増えます。</p>
+      </div>
+      <div class="ladder" role="list">
+        <div class="rung" role="listitem" style="--c:#8BD86B; --w:3.33%"><b>ノーマル</b><span class="bar"><i></i></span><span class="x">1倍</span></div>
+        <div class="rung" role="listitem" style="--c:#FF8A80; --w:6.67%"><b>鬼</b><span class="bar"><i></i></span><span class="x">2倍</span></div>
+        <div class="rung" role="listitem" style="--c:#B9A2FF; --w:10%"><b>ヘル</b><span class="bar"><i></i></span><span class="x">3倍</span></div>
+        <div class="rung new" role="listitem" style="--c:#FFD76A; --w:33.3%"><b>ヘブンス<span class="tag">NEW</span></b><span class="bar"><i></i></span><span class="x">10倍</span></div>
+        <div class="rung new" role="listitem" style="--c:#9DB4FF; --w:100%"><b>ビッグバン<span class="tag">NEW</span></b><span class="bar"><i></i></span><span class="x">30倍</span></div>
+      </div>
+      <p class="ladder-note">倍率は、階層が進むにつれて敵が強くなる速さです。たとえばビッグバンの100階層は、ノーマルの3,000階層と同じ強さ。ヘブンスはヘルモード30000Fで、ビッグバンはヘブンスモード30000Fで、決戦ボスに勝つと選べるようになります。</p>
+    </div>
+  </section>
+
+  <!-- 地獄 -->
+  <section class="realm r-hell" aria-labelledby="hell-h">
+    <div class="wrap realm-grid">
+      <div class="realm-text">
+        <span class="mode-chip">ヘルモード 10000F〜30000F</span>
+        <h2 id="hell-h"><span class="nw">泣いている、</span><span class="nw">地獄の番人。</span></h2>
+        <p>地獄の奥で見つけたのは、まっぷたつに割れた般若の面。天界へつづく階段をまもる「はんにゃねこ」は、怒った顔の面の下で、ずっと泣いていた。</p>
+        <p class="quote">「天へのぼれば、おぬしも きっと 傷つく！」<small>はんにゃねこ</small></p>
+        <div class="bosses">
+          <div class="boss"><img src="img/ex/boss_hannya_shadow.webp" alt="" width="64" height="64"><div><b>はんにゃねこの影</b><span>ヘル 20000F</span></div></div>
+          <div class="boss"><img src="img/ex/boss_hannya.webp" alt="" width="64" height="64"><div><b>はんにゃねこ</b><span>ヘル 30000F・勝つとヘブンス解放</span></div></div>
+        </div>
+      </div>
+      <figure class="scene" style="margin:0"><img src="img/ex/scene_hannya.webp" alt="ヘル30000Fの決戦。紅いオーラをまとった、はんにゃねことの戦闘画面" width="780" height="454"></figure>
+    </div>
+  </section>
+
+  <!-- 天界 -->
+  <section class="realm r-heaven" aria-labelledby="heaven-h">
+    <div class="wrap realm-grid flip">
+      <div class="realm-text">
+        <span class="mode-chip">ヘブンスモード　敵の強くなる速さ10倍</span>
+        <h2 id="heaven-h"><span class="nw">門を閉ざした、</span><span class="nw">ねこ神。</span></h2>
+        <p>雲の上の神殿は、しんと静まりかえっていた。宝珠が割れた日から、ねこ神は天界の門を閉ざし、だれにも会おうとしない。ねこ天使ルミが生まれた場所で、勇者は神の試練を受ける。</p>
+        <p class="quote">「この宇宙を まかせられる 勇者かどうか！」<small>ねこ神</small></p>
+        <div class="bosses">
+          <div class="boss"><img src="img/ex/boss_kami_guard.webp" alt="" width="64" height="64"><div><b>光の守護ねこ</b><span>ヘブンス 20000F</span></div></div>
+          <div class="boss"><img src="img/ex/boss_kami.webp" alt="" width="64" height="64"><div><b>ねこ神</b><span>ヘブンス 30000F・勝つとビッグバン解放</span></div></div>
+        </div>
+      </div>
+      <figure class="scene" style="margin:0"><img src="img/ex/scene_kami.webp" alt="ヘブンス30000Fの決戦。金色の後光をまとった、ねこ神との戦闘画面" width="780" height="454"></figure>
+    </div>
+  </section>
+
+  <!-- 宇宙 -->
+  <section class="realm r-cosmos" aria-labelledby="cosmos-h">
+    <div class="wrap realm-grid">
+      <div class="realm-text">
+        <span class="mode-chip">ビッグバンモード　敵の強くなる速さ30倍</span>
+        <h2 id="cosmos-h"><span class="nw">宇宙は、</span><span class="nw">ひとつのあくびから。</span></h2>
+        <p>宝珠のぬくもりの正体は、宇宙が生まれたときの「はじまりの光」。冷えはじめた宇宙をあたためるため、勇者は時間をさかのぼる。最初のあくびでこの宇宙を生んだ「はじまりのねこ」を、起こしに行こう。</p>
+        <p class="quote">「……ふわぁ。だれ？ もうすこし、ねかせて……」<small>はじまりのねこ</small></p>
+        <div class="bosses">
+          <div class="boss"><img src="img/ex/boss_comet.webp" alt="" width="64" height="64"><div><b>ほうき星ねこ</b><span>ビッグバン 20000F</span></div></div>
+          <div class="boss"><img src="img/ex/boss_origin.webp" alt="" width="64" height="64"><div><b>はじまりのねこ</b><span>ビッグバン 30000F・最終話へ</span></div></div>
+        </div>
+      </div>
+      <figure class="scene" style="margin:0"><img src="img/ex/scene_origin.webp" alt="ビッグバン30000Fの決戦。白い光と宇宙色の輪をまとった、はじまりのねことの戦闘画面" width="780" height="454"></figure>
+    </div>
+  </section>
+
+  <!-- 物語とアップデート内容 -->
+  <section class="saga" aria-labelledby="saga-h">
+    <div class="wrap saga-grid">
+      <div>
+        <h2 id="saga-h">物語は全37話に。</h2>
+        <ol class="chapters">
+          <li style="--c:#FF6A4D"><b>第二部 天界編</b><span>地獄の番人の涙から、ねこ神の試練まで（7話）</span></li>
+          <li style="--c:#9DB4FF"><b>第三部 宇宙編</b><span>星のゆりかごから、宇宙いちばんのひだまりへ（4話）</span></li>
+          <li style="--c:#FFD76A"><b>決戦ボス6体に、専用テーマ曲</b><span>和太鼓の怒り、大聖堂の賛歌、星のきらめき</span></li>
+          <li style="--c:#B7AEFF"><b>踏破ごほうびのアーティファクト6種・称号9つ</b><span>天使の輪、ねこ神の羽衣、星のしんぞう ほか</span></li>
+          <li style="--c:#8BD86B"><b>ランキングにも2モード追加</b><span>累計・月間の踏破数をきそおう</span></li>
+        </ol>
+        <div class="chibi">
+          <img src="img/ex/chibi_kuro.webp" alt="ちびクロ" width="72" height="72">
+          <p><b>ちびクロ</b>もいっしょ。第一部の最後で生まれ変わった、あの子ねこ。いまではミャウリアいちばんのひなたぼっこ名人です。</p>
+        </div>
+      </div>
+      <div class="phones">
+        <div class="phone"><img src="img/ex/phone_reb.webp" alt="転生画面。ノーマルからビッグバンまで5つのモードを選べる" width="560" height="1212"></div>
+        <div class="phone"><img src="img/ex/phone_story.webp" alt="ストーリー画面。ねこ神が勇者に語りかける" width="560" height="1212"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="goal" id="play" aria-labelledby="goal-h">
+    <div class="wrap inner">
+      <img class="cat" src="img/costumes/hikari.png" alt="ひかりの勇者のきせかえを着たねこ勇者" width="160" height="160">
+      <h2 id="goal-h"><span class="nw">宇宙ごと、</span><span class="nw">ひなたぼっこ。</span></h2>
+      <p>ヘブンス・ビッグバンは、ヘルモードの先で待っています。</p>
+      <a class="store-badge" href="#play" data-appstore>
+        <img src="img/appstore-badge-preorder-jp.svg" alt="App Storeで予約注文" width="161" height="60">
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <nav aria-label="サイト内リンク">
+      <a href="index.html">公式サイト</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="terms.html">利用規約</a>
+      <span>お問い合わせ：<span class="contact">【お問い合わせ用メールアドレス】</span></span>
+    </nav>
+    <p>© 2026 【運営者名】</p>
+  </div>
+</footer>
+
+<script>
+/* ★App Store のURL（公開後に書きかえる。空ならバッジはページ内の #play を指す） */
+const APP_STORE_URL = '';
+if (APP_STORE_URL) {
+  document.querySelectorAll('[data-appstore]').forEach((a) => { a.href = APP_STORE_URL; a.target = '_blank'; a.rel = 'noopener'; });
+}
+
+/* ヒーローの星空（動きを減らす設定のときは止めた1枚） */
+(() => {
+  const cv = document.getElementById('stars');
+  const ctx = cv.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let stars = [], w = 0, h = 0, dpr = 1;
+  function size() {
+    dpr = Math.min(2, devicePixelRatio || 1);
+    w = cv.clientWidth; h = cv.clientHeight;
+    cv.width = w * dpr; cv.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const n = Math.round((w * h) / 2600);
+    stars = Array.from({ length: n }, () => ({ x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.4 + 0.3, p: Math.random() * 6.28, s: 0.6 + Math.random() * 1.6 }));
+  }
+  function draw(t) {
+    ctx.clearRect(0, 0, w, h);
+    for (const s of stars) {
+      const a = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(s.p + t * 0.001 * s.s));
+      ctx.globalAlpha = a;
+      ctx.fillStyle = '#E9E6FF';
+      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 6.283); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    if (!still) requestAnimationFrame(draw);
+  }
+  size(); addEventListener('resize', size);
+  draw(0);
+})();
+</script>

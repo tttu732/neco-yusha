@@ -1,10 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ねこ勇者 天界・宇宙編</title>
-<meta name="claude:search" content="スマホ向け放置育成RPG「ねこ勇者」の追加コンテンツを紹介する1ページの特設サイト。星空のヒーローから、地獄の紅、天界の白金、宇宙の藍へと色が移り、新難易度ヘブンス・ビッグバンと決戦ボス、第二部・第三部の物語を紹介する。ゲームのアップデート告知ページ、ランディングページ。">
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="ねこ勇者 第二部 天界編・第三部 宇宙編。ヘブンスモード（敵の強くなる速さ10倍）とビッグバンモード（30倍）が登場。はんにゃねこ、ねこ神、はじまりのねこが待つ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=M+PLUS+Rounded+1c:wght@500;800&family=Shippori+Mincho+B1:wght@600;800&display=swap">
+<meta property="og:title" content="ねこ勇者 第二部 天界編・第三部 宇宙編">
+<meta property="og:description" content="ヘブンスモード（敵の強くなる速さ10倍）とビッグバンモード（30倍）が登場。地獄の底から、宇宙のはじまりへ。">
+<meta property="og:type" content="website">
+
+<meta property="og:image" content="https://tttu732.github.io/neco-yusha/ex/ogp_heaven.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://tttu732.github.io/neco-yusha/ex/icon.png">
 <style>
 /* レイアウト：地獄の底（紅）から天界（白金）をぬけて宇宙のはじまり（藍）へ。スクロールするほど「のぼっていく」1枚の縦長の絵 */
 :root {
@@ -165,7 +177,8 @@ footer { background: #07081A; color: #B9B4E8; padding-block: 30px; font-size: va
   .phone { width: 44vw; border-width: 4px; border-radius: 22px; }
 }
 </style>
-
+</head>
+<body>
 <!-- ヒーロー：宇宙のはじまり -->
 <header class="hero">
   <canvas id="stars" aria-hidden="true"></canvas>
@@ -177,16 +190,16 @@ footer { background: #07081A; color: #B9B4E8; padding-block: 30px; font-size: va
       <p class="lead">ヘル30000Fの先に、新しい難易度「ヘブンス」と「ビッグバン」。物語は天界をこえ、宇宙が生まれた瞬間までさかのぼる。</p>
       <div class="cta-row">
         <!-- ★公開後に App Store のURLへ（下の APP_STORE_URL） -->
-        <a class="store-badge" href="#play" data-appstore>
-          <img src="img/appstore-badge-preorder-jp.svg" alt="App Storeで予約注文" width="161" height="60">
+        <a class="store-badge" href="https://apps.apple.com/jp/app/id6827196685" data-appstore>
+          <img src="https://tttu732.github.io/neco-yusha/ex/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="App Storeで配信中" width="161" height="60">
         </a>
         <p class="cta-note">アップデートで登場<br>基本プレイ無料・iPhone／iPad</p>
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
-      <img class="origin" src="img/ex/boss_origin.webp" alt="" width="250" height="250">
-      <img class="hannya" src="img/ex/boss_hannya.webp" alt="" width="230" height="230">
-      <img class="kami" src="img/ex/boss_kami.webp" alt="" width="250" height="250">
+      <img class="origin" src="https://tttu732.github.io/neco-yusha/ex/boss_origin.webp" alt="" width="250" height="250">
+      <img class="hannya" src="https://tttu732.github.io/neco-yusha/ex/boss_hannya.webp" alt="" width="230" height="230">
+      <img class="kami" src="https://tttu732.github.io/neco-yusha/ex/boss_kami.webp" alt="" width="250" height="250">
     </div>
   </div>
 </header>
@@ -220,11 +233,11 @@ footer { background: #07081A; color: #B9B4E8; padding-block: 30px; font-size: va
         <p>地獄の奥で見つけたのは、まっぷたつに割れた般若の面。天界へつづく階段をまもる「はんにゃねこ」は、怒った顔の面の下で、ずっと泣いていた。</p>
         <p class="quote">「天へのぼれば、おぬしも きっと 傷つく！」<small>はんにゃねこ</small></p>
         <div class="bosses">
-          <div class="boss"><img src="img/ex/boss_hannya_shadow.webp" alt="" width="64" height="64"><div><b>はんにゃねこの影</b><span>ヘル 20000F</span></div></div>
-          <div class="boss"><img src="img/ex/boss_hannya.webp" alt="" width="64" height="64"><div><b>はんにゃねこ</b><span>ヘル 30000F・勝つとヘブンス解放</span></div></div>
+          <div class="boss"><img src="https://tttu732.github.io/neco-yusha/ex/boss_hannya_shadow.webp" alt="" width="64" height="64"><div><b>はんにゃねこの影</b><span>ヘル 20000F</span></div></div>
+          <div class="boss"><img src="https://tttu732.github.io/neco-yusha/ex/boss_hannya.webp" alt="" width="64" height="64"><div><b>はんにゃねこ</b><span>ヘル 30000F・勝つとヘブンス解放</span></div></div>
         </div>
       </div>
-      <figure class="scene" style="margin:0"><img src="img/ex/scene_hannya.webp" alt="ヘル30000Fの決戦。紅いオーラをまとった、はんにゃねことの戦闘画面" width="780" height="454"></figure>
+      <figure class="scene" style="margin:0"><img src="https://tttu732.github.io/neco-yusha/ex/scene_hannya.webp" alt="ヘル30000Fの決戦。紅いオーラをまとった、はんにゃねことの戦闘画面" width="780" height="454"></figure>
     </div>
   </section>
 
@@ -237,11 +250,11 @@ footer { background: #07081A; color: #B9B4E8; padding-block: 30px; font-size: va
         <p>雲の上の神殿は、しんと静まりかえっていた。宝珠が割れた日から、ねこ神は天界の門を閉ざし、だれにも会おうとしない。ねこ天使ルミが生まれた場所で、勇者は神の試練を受ける。</p>
         <p class="quote">「この宇宙を まかせられる 勇者かどうか！」<small>ねこ神</small></p>
         <div class="bosses">
-          <div class="boss"><img src="img/ex/boss_kami_guard.webp" alt="" width="64" height="64"><div><b>光の守護ねこ</b><span>ヘブンス 20000F</span></div></div>
-          <div class="boss"><img src="img/ex/boss_kami.webp" alt="" width="64" height="64"><div><b>ねこ神</b><span>ヘブンス 30000F・勝つとビッグバン解放</span></div></div>
+          <div class="boss"><img src="https://tttu732.github.io/neco-yusha/ex/boss_kami_guard.webp" alt="" width="64" height="64"><div><b>光の守護ねこ</b><span>ヘブンス 20000F</span></div></div>
+          <div class="boss"><img src="https://tttu732.github.io/neco-yusha/ex/boss_kami.webp" alt="" width="64" height="64"><div><b>ねこ神</b><span>ヘブンス 30000F・勝つとビッグバン解放</span></div></div>
         </div>
       </div>
-      <figure class="scene" style="margin:0"><img src="img/ex/scene_kami.webp" alt="ヘブンス30000Fの決戦。金色の後光をまとった、ねこ神との戦闘画面" width="780" height="454"></figure>
+      <figure class="scene" style="margin:0"><img src="https://tttu732.github.io/neco-yusha/ex/scene_kami.webp" alt="ヘブンス30000Fの決戦。金色の後光をまとった、ねこ神との戦闘画面" width="780" height="454"></figure>
     </div>
   </section>
 
@@ -254,11 +267,11 @@ footer { background: #07081A; color: #B9B4E8; padding-block: 30px; font-size: va
         <p>宝珠のぬくもりの正体は、宇宙が生まれたときの「はじまりの光」。冷えはじめた宇宙をあたためるため、勇者は時間をさかのぼる。最初のあくびでこの宇宙を生んだ「はじまりのねこ」を、起こしに行こう。</p>
         <p class="quote">「……ふわぁ。だれ？ もうすこし、ねかせて……」<small>はじまりのねこ</small></p>
         <div class="bosses">
-          <div class="boss"><img src="img/ex/boss_comet.webp" alt="" width="64" height="64"><div><b>ほうき星ねこ</b><span>ビッグバン 20000F</span></div></div>
-          <div class="boss"><img src="img/ex/boss_origin.webp" alt="" width="64" height="64"><div><b>はじまりのねこ</b><span>ビッグバン 30000F・最終話へ</span></div></div>
+          <div class="boss"><img src="https://tttu732.github.io/neco-yusha/ex/boss_comet.webp" alt="" width="64" height="64"><div><b>ほうき星ねこ</b><span>ビッグバン 20000F</span></div></div>
+          <div class="boss"><img src="https://tttu732.github.io/neco-yusha/ex/boss_origin.webp" alt="" width="64" height="64"><div><b>はじまりのねこ</b><span>ビッグバン 30000F・最終話へ</span></div></div>
         </div>
       </div>
-      <figure class="scene" style="margin:0"><img src="img/ex/scene_origin.webp" alt="ビッグバン30000Fの決戦。白い光と宇宙色の輪をまとった、はじまりのねことの戦闘画面" width="780" height="454"></figure>
+      <figure class="scene" style="margin:0"><img src="https://tttu732.github.io/neco-yusha/ex/scene_origin.webp" alt="ビッグバン30000Fの決戦。白い光と宇宙色の輪をまとった、はじまりのねことの戦闘画面" width="780" height="454"></figure>
     </div>
   </section>
 
@@ -275,24 +288,24 @@ footer { background: #07081A; color: #B9B4E8; padding-block: 30px; font-size: va
           <li style="--c:#8BD86B"><b>ランキングにも2モード追加</b><span>累計・月間の踏破数をきそおう</span></li>
         </ol>
         <div class="chibi">
-          <img src="img/ex/chibi_kuro.webp" alt="ちびクロ" width="72" height="72">
+          <img src="https://tttu732.github.io/neco-yusha/ex/chibi_kuro.webp" alt="ちびクロ" width="72" height="72">
           <p><b>ちびクロ</b>もいっしょ。第一部の最後で生まれ変わった、あの子ねこ。いまではミャウリアいちばんのひなたぼっこ名人です。</p>
         </div>
       </div>
       <div class="phones">
-        <div class="phone"><img src="img/ex/phone_reb.webp" alt="転生画面。ノーマルからビッグバンまで5つのモードを選べる" width="560" height="1212"></div>
-        <div class="phone"><img src="img/ex/phone_story.webp" alt="ストーリー画面。ねこ神が勇者に語りかける" width="560" height="1212"></div>
+        <div class="phone"><img src="https://tttu732.github.io/neco-yusha/ex/phone_reb.webp" alt="転生画面。ノーマルからビッグバンまで5つのモードを選べる" width="560" height="1212"></div>
+        <div class="phone"><img src="https://tttu732.github.io/neco-yusha/ex/phone_story.webp" alt="ストーリー画面。ねこ神が勇者に語りかける" width="560" height="1212"></div>
       </div>
     </div>
   </section>
 
   <section class="goal" id="play" aria-labelledby="goal-h">
     <div class="wrap inner">
-      <img class="cat" src="img/costumes/hikari.png" alt="ひかりの勇者のきせかえを着たねこ勇者" width="160" height="160">
+      <img class="cat" src="https://tttu732.github.io/neco-yusha/costumes/hikari.png" alt="ひかりの勇者のきせかえを着たねこ勇者" width="160" height="160">
       <h2 id="goal-h"><span class="nw">宇宙ごと、</span><span class="nw">ひなたぼっこ。</span></h2>
       <p>ヘブンス・ビッグバンは、ヘルモードの先で待っています。</p>
-      <a class="store-badge" href="#play" data-appstore>
-        <img src="img/appstore-badge-preorder-jp.svg" alt="App Storeで予約注文" width="161" height="60">
+      <a class="store-badge" href="https://apps.apple.com/jp/app/id6827196685" data-appstore>
+        <img src="https://tttu732.github.io/neco-yusha/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg" alt="App Storeで配信中" width="161" height="60">
       </a>
     </div>
   </section>
@@ -301,18 +314,17 @@ footer { background: #07081A; color: #B9B4E8; padding-block: 30px; font-size: va
 <footer>
   <div class="wrap foot">
     <nav aria-label="サイト内リンク">
-      <a href="index.html">公式サイト</a>
-      <a href="privacy.html">プライバシーポリシー</a>
-      <a href="terms.html">利用規約</a>
-      <span>お問い合わせ：<span class="contact">【お問い合わせ用メールアドレス】</span></span>
+      <a href="https://tttu732.github.io/neco-yusha/index.html">公式サイト</a>
+      <a href="https://tttu732.github.io/neco-yusha/privacy.html">プライバシーポリシー</a>
+      <a href="https://tttu732.github.io/neco-yusha/terms.html">利用規約</a>
     </nav>
-    <p>© 2026 【運営者名】</p>
+    <p>© 2026 ねこ勇者</p>
   </div>
 </footer>
 
 <script>
 /* ★App Store のURL（公開後に書きかえる。空ならバッジはページ内の #play を指す） */
-const APP_STORE_URL = '';
+const APP_STORE_URL = 'https://apps.apple.com/jp/app/id6827196685';
 if (APP_STORE_URL) {
   document.querySelectorAll('[data-appstore]').forEach((a) => { a.href = APP_STORE_URL; a.target = '_blank'; a.rel = 'noopener'; });
 }
@@ -346,3 +358,5 @@ if (APP_STORE_URL) {
   draw(0);
 })();
 </script>
+</body>
+</html>
